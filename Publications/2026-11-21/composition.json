@@ -1,0 +1,18 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "impact",
+  "cote": "gauche",
+  "accent": "#E8C27A",
+  "reference": "Éphésiens 1:3",
+  "lignes": [
+    "+ Béni soit Dieu,",
+    "le Père de notre Seigneur",
+    "Jésus-Christ,",
+    "qui nous a bénis de",
+    "[toutes sortes de]",
+    "[bénédictions spirituelles]",
+    "dans les lieux célestes",
+    "[en Christ !]"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "impact",
+  "cote": "droite",
+  "accent": "#E8C27A",
+  "reference": "Jean 11:40",
+  "lignes": [
+    "- Jésus lui dit :",
+    "Ne t’ai-je pas dit",
+    "que, [si tu crois,]",
+    "tu verras",
+    "[la gloire de Dieu ?]"
+  ]
+}

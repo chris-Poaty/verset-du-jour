@@ -1,0 +1,17 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "citation",
+  "cote": "droite",
+  "accent": "#E8C27A",
+  "reference": "Josué 1:9",
+  "lignes": [
+    "+ [Ne t’ai-je pas donné cet ordre :]",
+    "[Fortifie-toi et prends courage ?]",
+    "Ne t’effraie point",
+    "et ne t’épouvante point,",
+    "car l’Éternel, ton Dieu,",
+    "[est avec toi]",
+    "dans tout ce que tu entreprendras."
+  ]
+}

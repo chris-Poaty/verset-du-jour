@@ -1,0 +1,18 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "classique",
+  "cote": "droite",
+  "accent": "#E8C27A",
+  "reference": "Proverbes 3:5-6",
+  "lignes": [
+    "Confie-toi en l’Éternel",
+    "[de tout ton cœur,]",
+    "et ne t’appuie pas",
+    "sur ta sagesse ;",
+    "{reconnais-le}",
+    "{dans toutes tes voies,}",
+    "et [il aplanira]",
+    "[tes sentiers.]"
+  ]
+}

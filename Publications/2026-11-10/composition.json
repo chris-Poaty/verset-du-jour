@@ -1,0 +1,16 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "classique",
+  "cote": "gauche",
+  "vertical": "bas",
+  "accent": "#E8C27A",
+  "reference": "Proverbes 23:18",
+  "lignes": [
+    "Car",
+    "[il est un avenir,]",
+    "et [ton espérance]",
+    "ne sera pas",
+    "anéantie."
+  ]
+}

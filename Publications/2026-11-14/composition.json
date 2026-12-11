@@ -1,0 +1,19 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "classique",
+  "cote": "gauche",
+  "accent": "#E8C27A",
+  "vertical": "haut",
+  "reference": "Psaumes 84:12",
+  "lignes": [
+    "Car l’Éternel Dieu est",
+    "[un soleil et un bouclier,]",
+    "l’Éternel donne",
+    "[la grâce et la gloire,]",
+    "il ne refuse",
+    "{aucun bien} à ceux",
+    "qui marchent",
+    "dans l’intégrité."
+  ]
+}

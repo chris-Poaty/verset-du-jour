@@ -1,0 +1,17 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "impact",
+  "cote": "droite",
+  "vertical": "haut",
+  "accent": "#E8C27A",
+  "reference": "Philippiens 1:6",
+  "lignes": [
+    "Je suis persuadé",
+    "que celui qui a commencé",
+    "en vous",
+    "[cette bonne œuvre]",
+    "[la rendra parfaite]",
+    "- pour le jour de Jésus-Christ."
+  ]
+}

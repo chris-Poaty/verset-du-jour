@@ -1,0 +1,14 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "classique",
+  "cote": "droite",
+  "accent": "#5BC0E8",
+  "reference": "Psaumes 107:6",
+  "lignes": [
+    "Dans leur détresse,",
+    "ils [crièrent à l’Éternel,]",
+    "et [il les délivra]",
+    "{de leurs angoisses.}"
+  ]
+}

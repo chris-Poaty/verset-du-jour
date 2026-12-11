@@ -1,0 +1,17 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "classique",
+  "cote": "droite",
+  "accent": "#E8C27A",
+  "reference": "Ésaïe 40:31",
+  "lignes": [
+    "Mais ceux qui se confient",
+    "en l’Éternel",
+    "[renouvellent leur force.]",
+    "Ils prennent le vol",
+    "[comme les aigles ;]",
+    "Ils courent, et ne se lassent point,",
+    "{Ils marchent, et ne se fatiguent point.}"
+  ]
+}

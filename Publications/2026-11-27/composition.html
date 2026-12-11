@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1080px; overflow: hidden; background: #111; }
+.toile { position: relative; width: 1080px; height: 1080px; overflow: hidden;
+  background: var(--fond) center / cover no-repeat; }
+.voile { position: absolute; inset: 0; background: var(--voile); }
+.vignette { position: absolute; inset: 0;
+  background: radial-gradient(ellipse at center, transparent 55%, rgba(0,0,0,.45) 100%); }
+.bloc { position: absolute; top: 0; bottom: 0; width: 600px; display: flex; flex-direction: column;
+  justify-content: var(--vertical); padding: 120px 0 150px; }
+.gauche .bloc { left: 84px; align-items: flex-start; text-align: left; }
+.droite .bloc { right: 84px; align-items: flex-end; text-align: right; }
+.texte { font-size: var(--taille); color: #fff; text-shadow: 0 2px 14px rgba(0,0,0,.55); }
+.ligne { font-size: calc(1em * var(--e)); white-space: nowrap; }
+.accent { color: var(--accent); }
+.signature { position: absolute; left: 0; right: 0; bottom: 42px; text-align: center;
+  font-family: 'Avenir Next', 'Helvetica Neue', 'Montserrat', 'Liberation Sans', 'DejaVu Sans', sans-serif; font-weight: 400; font-size: 21px;
+  letter-spacing: .62em; padding-left: .62em; color: rgba(255,255,255,.72);
+  text-shadow: 0 1px 6px rgba(0,0,0,.6); }
+
+.texte { font-family: 'Avenir Next', 'Helvetica Neue', 'Montserrat', 'Liberation Sans', 'DejaVu Sans', sans-serif; font-weight: 400; line-height: 1.18; }
+.fort, .accent { font-weight: 600; }
+.ref { margin-top: .9em; font-family: 'Avenir Next', 'Montserrat', 'Liberation Sans', 'DejaVu Sans', sans-serif; font-size: 26px; font-weight: 400;
+  letter-spacing: .04em; color: rgba(255,255,255,.88); text-transform: uppercase;
+  text-shadow: 0 1px 8px rgba(0,0,0,.6); }
+.ref::before { content: ''; display: block; width: 120px; height: 2px; background: var(--accent);
+  margin-bottom: 26px; }
+.droite .ref::before { margin-left: auto; }
+</style></head>
+<body><div class="toile droite" style="--fond:url('file:///mnt/user-data/outputs/2026-11-27/fond.png');--voile:linear-gradient(270deg, rgba(0,0,0,.62) 0%, rgba(0,0,0,.35) 45%, rgba(0,0,0,0) 75%);--accent:#E8C27A;--vertical:center;--taille:62px;--ref-align:auto">
+<div class="voile"></div><div class="vignette"></div>
+<div class="bloc"><div class="texte"><div class="ligne" style="--e:1.3"><span class="accent">Avec Dieu,</span></div>
+<div class="ligne" style="--e:1.0"><span class="accent">nous ferons</span></div>
+<div class="ligne" style="--e:1.0"><span class="accent">des exploits ;</span></div>
+<div class="ligne" style="--e:1.0"><span class="fort">Il écrasera</span></div>
+<div class="ligne" style="--e:1.0"><span class="fort">nos ennemis.</span></div></div><div class="ref">Psaumes 60:14</div></div>
+<div class="signature">ARN MINISTRIES</div>
+</div>
+<script>
+(function () {
+  const bloc = document.querySelector('.bloc');
+  const texte = document.querySelector('.texte');
+  const ref = document.querySelector('.ref');
+  const largeurMax = bloc.clientWidth;
+  const hauteurMax = bloc.clientHeight - 270 - ref.offsetHeight;
+  let taille = parseFloat(getComputedStyle(texte).fontSize);
+  for (let i = 0; i < 60; i++) {
+    let large = 0;
+    texte.querySelectorAll('.ligne').forEach(l => { large = Math.max(large, l.scrollWidth); });
+    const k = Math.min(largeurMax / large, hauteurMax / texte.scrollHeight);
+    if (Math.abs(k - 1) < 0.01) break;
+    taille = Math.max(24, Math.min(taille * k, 112));
+    texte.style.fontSize = taille + 'px';
+  }
+  document.body.dataset.taille = taille.toFixed(1);
+})();
+</script>
+</body></html>

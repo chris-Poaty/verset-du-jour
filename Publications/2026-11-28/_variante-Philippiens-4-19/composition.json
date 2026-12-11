@@ -1,0 +1,18 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "impact",
+  "cote": "gauche",
+  "accent": "#E8C27A",
+  "reference": "Philippiens 4:19",
+  "lignes": [
+    "+ Et mon Dieu",
+    "[pourvoira]",
+    "[à tous]",
+    "[vos besoins]",
+    "[selon sa]",
+    "[richesse,]",
+    "- avec gloire,",
+    "- en Jésus-Christ."
+  ]
+}

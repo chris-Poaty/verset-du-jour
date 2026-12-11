@@ -1,0 +1,17 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "impact",
+  "cote": "droite",
+  "accent": "#E8C27A",
+  "reference": "Hébreux 11:1",
+  "lignes": [
+    "Or la foi est",
+    "[une ferme assurance]",
+    "des choses",
+    "qu’on espère,",
+    "une démonstration",
+    "de [celles qu’on]",
+    "[ne voit pas.]"
+  ]
+}

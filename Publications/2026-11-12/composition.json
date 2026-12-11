@@ -1,0 +1,14 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "citation",
+  "cote": "gauche",
+  "accent": "#5BC0E8",
+  "reference": "Exode 14:14",
+  "lignes": [
+    "+ [L’Éternel combattra]",
+    "+ [pour vous ;]",
+    "et vous,",
+    "{gardez le silence.}"
+  ]
+}

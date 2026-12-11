@@ -1,0 +1,15 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "citation",
+  "cote": "gauche",
+  "accent": "#E8C27A",
+  "reference": "Marc 9:23",
+  "vertical": "haut",
+  "lignes": [
+    "Jésus lui dit :",
+    "+ [Si tu peux !…]",
+    "[Tout est possible]",
+    "[à celui qui croit.]"
+  ]
+}

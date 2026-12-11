@@ -1,0 +1,15 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "classique",
+  "cote": "droite",
+  "accent": "#E8C27A",
+  "reference": "Psaumes 60:14",
+  "lignes": [
+    "+ [Avec Dieu,]",
+    "[nous ferons]",
+    "[des exploits ;]",
+    "{Il écrasera}",
+    "{nos ennemis.}"
+  ]
+}

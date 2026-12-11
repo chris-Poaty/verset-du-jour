@@ -1,0 +1,19 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "classique",
+  "cote": "gauche",
+  "accent": "#E8C27A",
+  "vertical": "haut",
+  "reference": "Lamentations 3:22-23",
+  "lignes": [
+    "Les bontés de l’Éternel",
+    "ne sont pas épuisées,",
+    "ses compassions",
+    "ne sont pas à leur terme ;",
+    "[elles se renouvellent]",
+    "[chaque matin.]",
+    "Oh ! que [ta fidélité]",
+    "est grande !"
+  ]
+}

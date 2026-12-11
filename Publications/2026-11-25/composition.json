@@ -1,0 +1,18 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "classique",
+  "cote": "droite",
+  "accent": "#9BD77A",
+  "reference": "Sophonie 3:17",
+  "vertical": "haut",
+  "lignes": [
+    "L’Éternel, ton Dieu, [est au milieu de toi,]",
+    "comme un héros qui sauve ;",
+    "Il fera de toi [sa plus grande joie ;]",
+    "{Il gardera le silence}",
+    "{dans son amour ;}",
+    "Il aura pour toi",
+    "[des transports d’allégresse.]"
+  ]
+}

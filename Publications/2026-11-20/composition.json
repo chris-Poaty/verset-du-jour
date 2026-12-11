@@ -1,0 +1,16 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "classique",
+  "cote": "droite",
+  "accent": "#E8C27A",
+  "reference": "Deutéronome 20:4",
+  "lignes": [
+    "Car l’Éternel,",
+    "{votre Dieu,}",
+    "[marche avec vous,]",
+    "pour combattre",
+    "vos ennemis,",
+    "[pour vous sauver.]"
+  ]
+}

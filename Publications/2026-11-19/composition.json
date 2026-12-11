@@ -1,0 +1,17 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "impact",
+  "cote": "gauche",
+  "accent": "#5BC0E8",
+  "reference": "2 Corinthiens 3:17",
+  "lignes": [
+    "Or, le Seigneur",
+    "c’est l’Esprit ;",
+    "et là où est",
+    "- [l’Esprit]",
+    "- [du Seigneur,]",
+    "+ [là est]",
+    "+ [la liberté.]"
+  ]
+}

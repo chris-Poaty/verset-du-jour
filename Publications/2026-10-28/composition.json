@@ -1,0 +1,19 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "citation",
+  "cote": "gauche",
+  "accent": "#E8C27A",
+  "reference": "Ésaïe 41:10",
+  "lignes": [
+    "+ [Ne crains rien,]",
+    "car je suis avec toi ;",
+    "ne promène pas",
+    "des regards inquiets,",
+    "car je suis ton Dieu ;",
+    "[je te fortifie,]",
+    "je viens à ton secours,",
+    "je te soutiens",
+    "[de ma droite triomphante.]"
+  ]
+}

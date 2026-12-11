@@ -1,0 +1,17 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "citation",
+  "cote": "gauche",
+  "accent": "#E8C27A",
+  "reference": "Jean 16:33",
+  "lignes": [
+    "Je vous ai dit ces choses,",
+    "afin que vous ayez",
+    "[la paix en moi.]",
+    "Vous aurez des tribulations",
+    "dans le monde ;",
+    "mais prenez courage,",
+    "+ [j’ai vaincu le monde.]"
+  ]
+}

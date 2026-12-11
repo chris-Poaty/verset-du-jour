@@ -1,0 +1,16 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "citation",
+  "cote": "gauche",
+  "accent": "#E8C27A",
+  "reference": "Nombres 6:24-26",
+  "lignes": [
+    "Que l’Éternel [te bénisse,]",
+    "et qu’il te garde !",
+    "Que l’Éternel [fasse luire sa face] sur toi,",
+    "et qu’il t’accorde sa grâce !",
+    "Que l’Éternel tourne sa face vers toi,",
+    "et qu’il [te donne la paix !]"
+  ]
+}

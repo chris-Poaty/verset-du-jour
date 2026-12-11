@@ -1,0 +1,17 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "impact",
+  "cote": "gauche",
+  "accent": "#5BC0E8",
+  "reference": "Jean 8:36",
+  "vertical": "bas",
+  "lignes": [
+    "- Si donc",
+    "- [le Fils vous]",
+    "- [affranchit,]",
+    "- vous serez",
+    "- [réellement]",
+    "- [libres.]"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "impact",
+  "cote": "gauche",
+  "accent": "#E8C27A",
+  "reference": "Galates 6:9",
+  "lignes": [
+    "Ne nous lassons pas",
+    "de [faire le bien ;]",
+    "car [nous moissonnerons]",
+    "au temps convenable,",
+    "- si nous ne nous",
+    "- relâchons pas."
+  ]
+}

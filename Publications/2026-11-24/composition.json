@@ -1,0 +1,18 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "citation",
+  "cote": "gauche",
+  "accent": "#E8C27A",
+  "reference": "Romains 15:13",
+  "lignes": [
+    "+ [Que le Dieu de l’espérance]",
+    "vous remplisse",
+    "[de toute joie et de toute paix]",
+    "dans la foi,",
+    "pour que [vous abondiez]",
+    "[en espérance,]",
+    "par la puissance",
+    "du Saint-Esprit !"
+  ]
+}
