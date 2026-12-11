@@ -1,0 +1,16 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "classique",
+  "cote": "droite",
+  "accent": "#9BD77A",
+  "reference": "Psaumes 23:6",
+  "lignes": [
+    "Oui, [le bonheur et la grâce]",
+    "m’accompagneront",
+    "tous les jours de ma vie,",
+    "{et j’habiterai}",
+    "[dans la maison de l’Éternel]",
+    "jusqu’à la fin de mes jours."
+  ]
+}
