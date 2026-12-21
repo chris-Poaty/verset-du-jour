@@ -1,0 +1,15 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "impact",
+  "cote": "gauche",
+  "accent": "#E8C27A",
+  "reference": "Luc 1:37",
+  "vertical": "bas",
+  "lignes": [
+    "Car rien",
+    "n’est",
+    "[impossible]",
+    "[à Dieu.]"
+  ]
+}
