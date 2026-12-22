@@ -1,0 +1,17 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "classique",
+  "cote": "droite",
+  "accent": "#F2D492",
+  "reference": "Ésaïe 9:1",
+  "lignes": [
+    "Le peuple qui marchait",
+    "dans les ténèbres",
+    "[Voit une grande lumière ;]",
+    "Sur ceux qui habitaient",
+    "le pays de l’ombre",
+    "de la mort",
+    "[Une lumière resplendit.]"
+  ]
+}
