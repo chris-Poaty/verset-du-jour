@@ -1,0 +1,17 @@
+{
+  "fond": "fond.png",
+  "sortie": "verset-du-jour.png",
+  "modele": "citation",
+  "cote": "gauche",
+  "accent": "#5BC0E8",
+  "reference": "Jean 14:27",
+  "lignes": [
+    "+ [Je vous laisse la paix,]",
+    "[je vous donne ma paix.]",
+    "Je ne vous donne pas",
+    "comme le monde donne.",
+    "[Que votre cœur]",
+    "[ne se trouble point,]",
+    "et ne s’alarme point."
+  ]
+}
